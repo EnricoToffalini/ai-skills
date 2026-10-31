@@ -77,7 +77,7 @@ If rows belong to groups, add a separator after the last row of a group rather t
 
 ## APA/manuscript work
 
-When an existing manuscript uses `apaquarto`, preserve it. Targeted LaTeX additions for table spacing, float placement, or page behavior are appropriate when they fix real rendering problems.
+apaquarto is the default for new papers and for anything in APA style; see `apa-manuscripts.md` for setup, YAML template, and examples. When an existing manuscript uses `apaquarto`, preserve it. Targeted LaTeX additions for table spacing, float placement, or page behavior are appropriate when they fix real rendering problems.
 
 Do not rewrite an APA manuscript into a different framework merely because another PDF system is available.
 

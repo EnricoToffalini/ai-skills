@@ -1,6 +1,6 @@
 ---
 name: reporting-style-enrico
-description: Apply Enrico Toffalini's preferred conventions for scientific and technical reports, Quarto documents, research websites, supplementary materials, and publication-oriented HTML/PDF outputs. Use when creating or substantially revising reporting artifacts for Enrico, especially when the authoring stack is unspecified. Prefer Quarto Markdown as the default for new work, while preserving an explicit user choice or a sensible existing stack. For substantial new or nearly empty repositories, also organize a shallow, agent-friendly project and create AGENTS.md/README/roadmap material only when scale warrants it; do not add scaffolding or AI-oriented files to small or already well-structured tasks by habit.
+description: Apply Enrico Toffalini's preferred conventions for scientific and technical reports, Quarto documents, research websites, supplementary materials, and publication-oriented HTML/PDF outputs. Use when creating or substantially revising reporting artifacts for Enrico, especially when the authoring stack is unspecified. Prefer Quarto Markdown as the default for new work, while preserving an explicit user choice or a sensible existing stack. When Enrico asks to draft a paper, manuscript, commentary, or a report clearly shaped as a scientific paper, and above all when APA style is requested, use the Quarto extension apaquarto (wjschne/apaquarto) by default. For substantial new or nearly empty repositories, also organize a shallow, agent-friendly project and create AGENTS.md/README/roadmap material only when scale warrants it; do not add scaffolding or AI-oriented files to small or already well-structured tasks by habit.
 ---
 
 # Enrico's Reporting Style
@@ -23,6 +23,7 @@ Do not replace a working existing stack merely to impose Quarto. Do not introduc
 ## Default authoring choices
 
 - For a new scientific/technical report, website, supplementary document, or research microsite with no requested stack, use **Quarto Markdown (`.qmd`)**.
+- For a **paper or manuscript** (article, commentary, reply, or a report that is clearly a scientific paper), use **apaquarto** (`wjschne/apaquarto`) by default. When APA style is requested, always use it unless Enrico says otherwise. Read `references/apa-manuscripts.md`, which also lists Enrico's own manuscripts as models of how a paper should be set up.
 - For web-first work, prefer Quarto HTML/website output with focused CSS/SCSS customization.
 - For paginated documents, prefer Quarto PDF with targeted LaTeX adjustments rather than accepting poor default pagination.
 - Use one source for multiple outputs when this remains clean, but allow HTML and PDF to have format-specific styling and layout rules.
@@ -42,16 +43,14 @@ For long-running substantial projects, keep agent-facing guidance useful to the 
 
 ## Visual language
 
-**Default look for HTML output:** unless Enrico asks otherwise or the project already has (or needs) its own identity, use Enrico's **house style**: UniPD-like red `#9b0014` with thin gold hairlines on a **white** page background, Cormorant Garamond headings with Source Sans Pro body, red navbar with gold hairline, red title banner. Ready-made `_brand.yml`, `styles.css` and `listing.css` are in `assets/house-style/`; read `references/house-style.md` before applying it. It applies especially to Quarto websites, but also to standalone HTML reports.
-
-Beyond that, aim for an editorial, restrained, information-first appearance.
+Aim for an editorial, restrained, information-first appearance.
 
 - Control line length and content width rather than filling the viewport.
 - Prefer a strong but limited accent color and quiet neutral supporting colors.
 - When a conventional top navbar is appropriate, strongly prefer a **solid accent-color bar with white text/icons** and a clear but restrained active state.
 - Use muted text for metadata, captions, secondary notes, and supporting information.
 - Prefer compact cards, thin rules, restrained shadows, and callouts with a strong left rule over large colored panels.
-- Avoid generic "AI-designed" aesthetics: oversized hero sections, excessive gradients, huge rounded cards, decorative dashboards, and large areas of purposeless whitespace. The house style's gradient navbar/banner and gold hairlines are a deliberate identity, not a license to add more decoration.
+- Avoid generic "AI-designed" aesthetics: oversized hero sections, excessive gradients, huge rounded cards, decorative dashboards, and large areas of purposeless whitespace.
 - Use typography and spacing to show hierarchy before adding decoration.
 
 For detailed HTML/CSS conventions, read `references/html-style.md`.

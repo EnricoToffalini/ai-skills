@@ -30,6 +30,10 @@ execute:
 
 If only one format is needed, configure only that format.
 
+## Paper or manuscript
+
+Use apaquarto, not the generic front matter above. See `apa-manuscripts.md` for the folder layout, YAML template, PDF fixes, and Enrico's example manuscripts.
+
 ## Small multi-page website
 
 ```text
