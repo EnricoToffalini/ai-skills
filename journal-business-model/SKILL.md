@@ -1,6 +1,6 @@
 ---
 name: journal-business-model
-description: 'Investigates who owns, publishes and profits from an academic journal, and helps a researcher act on it. Use it whenever someone asks about a journal or publisher, where to submit a paper, whether a journal is commercial, non-profit, society-run, diamond or "predatory", or what an APC costs and who gets the money. Use it also for any invitation to peer review: whether to accept, how to reply, whether to ask for a fee. For psychology, medicine and neighbouring fields, in any language (e.g. "che rivista è questa?", "mi conviene pubblicare qui?", "mi hanno chiesto una review").'
+description: 'Investigates who owns, publishes and profits from an academic journal, and helps a researcher act on it. Use it for any question about a journal or publisher, where to submit, whether a journal is commercial, non-profit, society-run, diamond or "predatory", or what an APC costs and who gets it; and for any peer review invitation: accept, reply, or ask for a fee. Psychology, medicine and neighbouring fields, any language (e.g. "che rivista è questa?", "mi hanno chiesto una review").'
 ---
 
 # Journal business model
