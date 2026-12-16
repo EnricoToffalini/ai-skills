@@ -19,6 +19,25 @@ How to classify a journal and what each model rewards. Facts checked December 20
 of a new title, or keep the journal behind subscriptions. "Free to read" proves
 even less.
 
+## Retreat scheme (for the opening header)
+
+The DPG retreat (2026, https://github.com/feracotommaso/retreat2026) grouped OA
+journals into five business models. Use these labels in the header that opens a
+reply, in the person's language (Italian labels as in the slides):
+
+| Retreat label | Examples | Incentive | Weak point | Models below |
+|---|---|---|---|---|
+| Native Gold OA, purely commercial ("commerciale puro") | MDPI, Frontiers, *Scientific Reports* | many articles, fast | special issues, delegated editorial power | 5 |
+| Native Gold OA, private publisher but a society behind it | *AMPPS* (APS/Sage), *JCPP Advances* (ACAMH/Wiley) | standards and reputation | unclear profit split between society and publisher | 3 |
+| Hybrid, often within transformative agreements | most traditional journals | mixed, often reputation | high APC outside an agreement | 3 or 4 (say which owner) |
+| Native Gold OA, published directly by a society or non-profit | PLOS, *Collabra* (UC Press), *Royal Society Open Science*, some APA titles | standards and reputation | ideally none | 2 |
+| Diamond OA (societies and/or university presses) | *Meta-Psychology*, *Journal of Numerical Cognition* | rigour | fragile funding, modest or no bibliometrics | 1 |
+
+The scheme has no slot for subscription-only titles or deceptive journals: name
+them plainly ("subscription only, company-owned"; "deceptive journal") using the
+groups below. For hybrid, always add who owns it, since the label alone hides the
+difference between Elsevier and a society.
+
 ## The models
 
 ### 1. Diamond, community or university run

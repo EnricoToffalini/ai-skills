@@ -25,7 +25,7 @@ form:
 | They bring | Do |
 |---|---|
 | a journal name, with or without "what is it?" | Step 1, then a short profile (2A) |
-| a question on something else: topical fit, scope, article types, review times, prestige | answer that fully first, then one or two sentences on the business model (2A) |
+| a question on something else: topical fit, scope, article types, review times, prestige | the two-line header, then answer that fully (2A) |
 | a paper or topic looking for a journal; two or more journals | Step 1 for each, then compare and recommend (2A) |
 | a question on an APC, invoice, waiver or agreement | Step 1, then the money trail and real cost (2A) |
 | a call for papers or invitation to submit | treat as 2A |
@@ -39,15 +39,28 @@ institution and country, so use them only when the affiliation is clear from wha
 person said or from the session. The language they write in doesn't reveal it. Otherwise
 keep to what holds everywhere and say what to check locally.
 
-**The person's question comes first.** People often ask about a journal to know whether
-their paper suits it. Then the fit is the answer, and the business model is a short
-note at the end. Its core is one plain sentence on where the money would go, for
-example "the APC would go to Elsevier, and the profit to RELX's shareholders", with the
-cost and any doubt. It must not take over the
-reply, lead it, or turn a good thematic match into a "no". Give it more room only if
-they ask, or if it is serious enough to change the decision, such as a deceptive
-journal or a high APC that cannot be avoided; then say so early, and still answer the
-question.
+**Open with a two-line header, then answer the question.** Whenever a reply is about a
+specific journal (to submit, to understand it, to review for it), its first lines,
+before anything else, say:
+
+- 🔓 **Open access**: the label (green, gold, hybrid, bronze, diamond, or
+  subscription only) and the APC, if any;
+- 💵 **Business model**: the category from the scheme presented at the DPG retreat
+  (`business-models.md`, "Retreat scheme"), with who owns and publishes it and where
+  the money ends up, in one plain sentence, e.g. "Native Gold OA, purely commercial:
+  the APC goes to MDPI, a private company".
+
+Keep the two dimensions apart, as the retreat did: OA says only whether readers pay;
+the model says who pays, who collects and what that rewards. For several journals,
+put the same two items as the first columns of the table. Mark anything not verified
+today.
+
+The header is information, not a verdict. After it comes the person's question, at
+full length: if they asked about topical fit, the fit is the answer, and the business
+model must not turn a good thematic match into a "no". Give the model more room only
+if they ask, or if it is serious enough to change the decision, such as a deceptive
+journal or a high APC that cannot be avoided; then say so right after the header, and
+still answer the question.
 
 If a request fits none of these, use the same facts and reasoning, and answer what was
 asked. Don't bring up review fees with someone who only wants to submit.
@@ -60,7 +73,7 @@ trust the evidence and say so: ownership changes often.
 
 | Need | File |
 |---|---|
-| Classify a journal; understand incentives | `references/business-models.md` |
+| Classify a journal (and the retreat labels for the opening header); understand incentives | `references/business-models.md` |
 | Find out who owns and publishes it; resolve doubts | `references/investigation.md` |
 | Choose where to submit; follow the APC; real cost, agreements, comparisons | `references/submission.md` |
 | Known journals, publishers and societies, as starting points | `references/journal-directory.md` |
@@ -149,6 +162,8 @@ constraints. Make the trade-off visible and let them choose.
 
 ## Step 2B: answer a review invitation
 
+Open with the same two-line header (OA level, business model), then:
+
 1. **Check that it is genuine** and who sent it.
 2. **Check the ordinary reasons first**: competence, conflict of interest, time.
    If any of these fails, the answer is a plain decline. Money does not cure a
@@ -167,8 +182,8 @@ constraints. Make the trade-off visible and let them choose.
 6. **Say where to send it.** Many invitations come from addresses that nobody
    reads, so find the person or office that can answer.
 
-For several invitations at once, start with a short table (journal, owner, advice,
-reason) and draft replies only where one is worth sending.
+For several invitations at once, start with a short table (journal, OA, business
+model, advice, reason) and draft replies only where one is worth sending.
 
 Give the recommendation and the draft together, so the person can send it after
 one reading. Choose a courteous, firm tone by default. Go caustic when asked, or
